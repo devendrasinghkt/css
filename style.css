@@ -3,6 +3,7 @@
     padding: 0%;
     box-sizing: border-box;
 }
+
 body{
     height:100%;
     width:100%;
@@ -35,10 +36,20 @@ body{
     height: 40px;
     width: 100%;
     border: 3px solid black;
+    border-left: 3px solid rgb(0, 255, 200);
     margin-bottom: 10px;
     background-color: rgb(219, 219, 241);
-}
 
+    /* animation: spin 1s linear 0s infinite normal; */
+}
+/* @keyframes spin {
+    from{
+        transform:rotate(0deg);
+    }
+    to{
+        transform:rotate(360deg);
+    }
+} */
 a{
     margin-left: 10px;
    font-weight: bold;
@@ -46,3 +57,4 @@ a{
    
     
 }
+
